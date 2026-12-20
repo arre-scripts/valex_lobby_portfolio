@@ -1,0 +1,20 @@
+.elo-notice .v-window { width: 60rem; max-width: calc(100vw - 4.8rem); max-height: calc(100vh - 9.6rem); }
+.elo-notice .v-window > main { display: flex; flex-direction: column; align-items: center; gap: 1.6rem; padding: 2.4rem 2.4rem 2rem; text-align: center; }
+.elo-notice .v-window > footer { margin-left: 0; padding: 1.4rem 2.4rem 2rem; border-top: 0; }
+
+.elo-lead { color: var(--muted); font-size: var(--t-l); }
+.elo-fair { max-width: 48rem; color: var(--dim); font-size: var(--t-s); }
+
+.elo-amount { display: flex; align-items: baseline; gap: 0.8rem; font-family: var(--title); font-size: 6.4rem; line-height: 1; }
+.elo-amount small { font-size: var(--t-xl); }
+.elo-notice .is-gain { color: var(--ok); }
+.elo-notice .is-loss { color: var(--danger); }
+
+.elo-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; width: 100%; background: var(--line); border: 1px solid var(--line); }
+.elo-facts > div { display: grid; gap: 0.4rem; padding: 1.2rem 1.4rem; background: var(--card); text-align: left; }
+.elo-facts dt { color: var(--dim); font-size: var(--t-s); }
+.elo-facts, .elo-facts dd { margin: 0; }
+.elo-facts dd { color: var(--ink); font-family: var(--title); font-size: var(--t-l); text-transform: uppercase; overflow-wrap: anywhere; }
+
+.elo-notice.is-list .v-window { width: 80rem; }
+.elo-list { width: 100%; text-align: left; }

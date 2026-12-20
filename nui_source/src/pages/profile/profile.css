@@ -1,0 +1,88 @@
+.profile { display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 1.6rem; width: 100%; max-width: 184rem; height: 100%; min-height: 0; margin: 0 auto; }
+.profile-top { display: grid; grid-template-columns: 1fr auto 1fr; align-items: start; margin-top: -2.4rem; }
+.profile-top > .v-tabs { grid-column: 2; }
+.profile-top > .v-button { grid-column: 3; align-self: center; justify-self: end; }
+.profile-view { min-height: 0; }
+.profile-overview { display: grid; grid-template-columns: 52rem minmax(0, 1fr); gap: 2.4rem; height: 100%; min-height: 0; }
+.profile-main { display: flex; flex-direction: column; gap: 1.6rem; min-height: 0; overflow-y: auto; padding-right: 0.8rem; }
+.profile-main > .history { flex: none; overflow: visible; }
+.profile-side { display: flex; flex-direction: column; gap: 1.2rem; min-height: 0; overflow-y: auto; }
+.profile-side h1 { font-size: var(--t-xl); }
+
+.identity { display: grid; gap: 1.2rem; padding: 2rem; }
+.identity .who { display: flex; align-items: center; gap: 1.4rem; }
+.identity .v-avatar { width: 7.2rem; height: 7.2rem; font-size: var(--t-xl); }
+.identity .who .name { display: grid; flex: 1; gap: 0.4rem; min-width: 0; }
+.identity h2 { font-size: var(--t-xxl); }
+.identity .clan { font-weight: 600; }
+.identity .clan span { font-family: var(--title); }
+.identity .who small, .identity .since { color: var(--dim); }
+.identity .numbers, .ranked-card .numbers { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.4rem; }
+.identity .v-stat, .ranked-card .v-stat { padding: 1rem 1.2rem; background: var(--row); }
+
+.stats-card { display: grid; gap: 1.2rem; padding: 1.6rem; }
+.stats-card .numbers { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.4rem; }
+.stats-card .number { display: flex; align-items: center; gap: 1.2rem; padding: 1rem 1.2rem; background: var(--row); }
+.stats-card .number:first-child { grid-column: 1 / -1; border-left: 2px solid var(--accent); }
+.stats-card .number:first-child b { color: var(--accent-text); font-size: var(--t-xxl); }
+.stats-card .number svg { color: var(--dim); width: 2.2rem; height: 2.2rem; }
+.stats-card .number span { display: grid; }
+.stats-card .number small { color: var(--dim); font-size: var(--t-s); }
+.stats-card .number b { font-size: var(--t-xl); }
+
+.ranked-card { display: grid; gap: 1.2rem; padding: 1.6rem; }
+.ranked-card > header { display: flex; align-items: center; justify-content: space-between; }
+.ranked-card > small { color: var(--dim); }
+.ranked-card .numbers { grid-template-columns: repeat(4, 1fr); }
+
+.history { display: flex; flex-direction: column; gap: 1.2rem; min-height: 0; overflow-y: auto; }
+.history > header { display: flex; align-items: baseline; gap: 1.6rem; }
+.history > header h1 { font-size: var(--t-xl); }
+.history > header small { color: var(--dim); }
+.history .match-name { font-weight: 600; }
+.history .is-up { color: var(--ok); }
+.history .is-down { color: var(--danger); }
+
+.identity .tags { display: flex; align-items: center; gap: 0.8rem; }
+.identity .numbers > :only-child { grid-column: 1 / -1; }
+.showcase { display: grid; gap: 1.6rem; padding: 1.6rem 2rem 2rem; }
+.showcase > header { display: flex; align-items: center; gap: 1.6rem; }
+.showcase > header > .what { display: grid; flex: 1; gap: 0.2rem; min-width: 0; }
+.showcase > header h1 { font-size: var(--t-xl); }
+.showcase > header small { color: var(--dim); }
+.showcase-slots { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.6rem; }
+.showcase-slot { display: grid; justify-items: center; align-content: start; gap: 0.6rem; min-width: 0; padding: 1.6rem 1.2rem 1.4rem; background: var(--row); text-align: center; }
+.showcase-slot .art { display: block; width: min(100%, 16rem); aspect-ratio: 1; }
+.showcase-slot b { width: 100%; margin-top: 0.4rem; font-size: var(--t-l); }
+.showcase-slot small { color: var(--dim); }
+.showcase-slot.is-empty { opacity: 0.45; }
+.latest { display: grid; gap: 1.2rem; padding: 1.6rem 2rem; }
+.latest h1 { font-size: var(--t-xl); }
+.latest-none { color: var(--dim); }
+.latest ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4rem; }
+.latest li { display: flex; align-items: center; gap: 1.2rem; min-width: 0; padding: 0.8rem 1.2rem 0.8rem 0.8rem; background: var(--row); }
+.latest li > span { display: grid; flex: 1; min-width: 0; }
+.latest li small, .latest time { color: var(--dim); font-size: var(--t-s); }
+.latest time { flex: none; }
+.showcase-editor > .v-window { width: 76rem; max-height: 86vh; }
+.showcase-editor main { display: grid; gap: 1.2rem; }
+.showcase-editor .picked { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.8rem; }
+.showcase-editor .picked li { display: grid; justify-items: center; gap: 0.6rem; min-width: 0; padding: 1rem 0.8rem; background: var(--row); text-align: center; }
+.showcase-editor .picked b { width: 100%; }
+.showcase-editor .picked .is-empty { align-content: center; opacity: 0.45; }
+.showcase-editor .picked .tools { display: flex; gap: 0.2rem; }
+.showcase-editor h3 { color: var(--dim); font-size: var(--t-s); }
+.showcase-editor .earned { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.4rem, 1fr)); gap: 0.6rem; max-height: 30rem; overflow-y: auto; }
+.showcase-editor .earned button { display: grid; place-items: center; padding: 0.6rem; border: 1px solid transparent; background: var(--row); transition: background var(--fast), border-color var(--fast); }
+.showcase-editor .earned button:hover { background: var(--hover); }
+.showcase-editor .earned button.is-picked { border-color: var(--accent); background: var(--accent-tint); }
+.profile-link { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: inherit; cursor: pointer; }
+.profile-link:hover { color: var(--accent-text); text-decoration: underline; text-underline-offset: 0.3rem; }
+@media (max-aspect-ratio: 3/2) {
+    .profile-overview { grid-template-columns: 42rem minmax(0, 1fr); gap: 1.6rem; }
+    .showcase-slots { gap: 0.8rem; }
+    .showcase-slot { padding: 1.2rem 0.6rem; }
+    .showcase-slot small { display: none; }
+    .latest ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .ranked-card .numbers { grid-template-columns: repeat(2, 1fr); }
+}

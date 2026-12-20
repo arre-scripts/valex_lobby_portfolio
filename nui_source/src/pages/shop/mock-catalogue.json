@@ -1,0 +1,1219 @@
+{
+    "items": [
+        {
+            "id": "tint_green",
+            "kind": "tint",
+            "label": "Field green",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "tint"
+        },
+        {
+            "id": "tint_army",
+            "kind": "tint",
+            "label": "Army",
+            "rarity": "uncommon",
+            "price": 3000,
+            "slot": "tint"
+        },
+        {
+            "id": "tint_orange",
+            "kind": "tint",
+            "label": "Orange",
+            "rarity": "uncommon",
+            "price": 3000,
+            "slot": "tint"
+        },
+        {
+            "id": "tint_patrol",
+            "kind": "tint",
+            "label": "Patrol blue",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "tint"
+        },
+        {
+            "id": "tint_pink",
+            "kind": "tint",
+            "label": "Pink",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "tint"
+        },
+        {
+            "id": "tint_platinum",
+            "kind": "tint",
+            "label": "Platinum",
+            "rarity": "epic",
+            "price": 12000,
+            "slot": "tint"
+        },
+        {
+            "id": "tint_gold",
+            "kind": "tint",
+            "label": "Gold",
+            "rarity": "legendary",
+            "price": 25000,
+            "slot": "tint"
+        },
+        {
+            "id": "finish_pistol",
+            "kind": "finish",
+            "label": "Gilded pistol",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "finish:WEAPON_PISTOL"
+        },
+        {
+            "id": "finish_combatpistol",
+            "kind": "finish",
+            "label": "Gilded combat pistol",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "finish:WEAPON_COMBATPISTOL"
+        },
+        {
+            "id": "finish_heavypistol",
+            "kind": "finish",
+            "label": "Wood grip heavy",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "finish:WEAPON_HEAVYPISTOL"
+        },
+        {
+            "id": "finish_pistol50",
+            "kind": "finish",
+            "label": "Pearl pistol .50",
+            "rarity": "epic",
+            "price": 12000,
+            "slot": "finish:WEAPON_PISTOL50"
+        },
+        {
+            "id": "finish_snspistol",
+            "kind": "finish",
+            "label": "Wood grip SNS",
+            "rarity": "uncommon",
+            "price": 3000,
+            "slot": "finish:WEAPON_SNSPISTOL"
+        },
+        {
+            "id": "finish_microsmg",
+            "kind": "finish",
+            "label": "Gilded micro SMG",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "finish:WEAPON_MICROSMG"
+        },
+        {
+            "id": "finish_smg",
+            "kind": "finish",
+            "label": "Gilded SMG",
+            "rarity": "epic",
+            "price": 12000,
+            "slot": "finish:WEAPON_SMG"
+        },
+        {
+            "id": "finish_assaultsmg",
+            "kind": "finish",
+            "label": "Gilded assault SMG",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "finish:WEAPON_ASSAULTSMG"
+        },
+        {
+            "id": "finish_specialcarbine",
+            "kind": "finish",
+            "label": "Etched special",
+            "rarity": "epic",
+            "price": 12000,
+            "slot": "finish:WEAPON_SPECIALCARBINE"
+        },
+        {
+            "id": "finish_bullpuprifle",
+            "kind": "finish",
+            "label": "Gilded bullpup rifle",
+            "rarity": "epic",
+            "price": 12000,
+            "slot": "finish:WEAPON_BULLPUPRIFLE"
+        },
+        {
+            "id": "finish_carbine",
+            "kind": "finish",
+            "label": "Gilded carbine",
+            "rarity": "legendary",
+            "price": 25000,
+            "slot": "finish:WEAPON_CARBINERIFLE"
+        },
+        {
+            "id": "finish_assaultrifle",
+            "kind": "finish",
+            "label": "Gilded assault rifle",
+            "rarity": "legendary",
+            "price": 25000,
+            "slot": "finish:WEAPON_ASSAULTRIFLE"
+        },
+        {
+            "id": "finish_combatmg",
+            "kind": "finish",
+            "label": "Etched combat MG",
+            "rarity": "epic",
+            "price": 12000,
+            "slot": "finish:WEAPON_COMBATMG"
+        },
+        {
+            "id": "finish_switchblade",
+            "kind": "finish",
+            "label": "VIP switchblade",
+            "rarity": "uncommon",
+            "price": 3000,
+            "slot": "finish:WEAPON_SWITCHBLADE"
+        },
+        {
+            "id": "effect_splash",
+            "kind": "effect",
+            "label": "Splash",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "effect"
+        },
+        {
+            "id": "effect_sparks",
+            "kind": "effect",
+            "label": "Short circuit",
+            "rarity": "uncommon",
+            "price": 3000,
+            "slot": "effect"
+        },
+        {
+            "id": "effect_banknotes",
+            "kind": "effect",
+            "label": "Payday",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "effect"
+        },
+        {
+            "id": "effect_confetti",
+            "kind": "effect",
+            "label": "Confetti",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "effect"
+        },
+        {
+            "id": "effect_clown",
+            "kind": "effect",
+            "label": "Clown show",
+            "rarity": "epic",
+            "price": 12000,
+            "slot": "effect"
+        },
+        {
+            "id": "effect_firework",
+            "kind": "effect",
+            "label": "Firework",
+            "rarity": "epic",
+            "price": 12000,
+            "slot": "effect"
+        },
+        {
+            "id": "effect_abduction",
+            "kind": "effect",
+            "label": "Abduction",
+            "rarity": "legendary",
+            "price": 25000,
+            "slot": "effect"
+        },
+        {
+            "id": "effect_vanish",
+            "kind": "effect",
+            "label": "Vanish",
+            "rarity": "legendary",
+            "price": 25000,
+            "slot": "effect"
+        },
+        {
+            "id": "sound_impact",
+            "kind": "sound",
+            "label": "Impact",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "sound"
+        },
+        {
+            "id": "sound_flash",
+            "kind": "sound",
+            "label": "Flash",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "sound"
+        },
+        {
+            "id": "sound_point",
+            "kind": "sound",
+            "label": "Point",
+            "rarity": "uncommon",
+            "price": 3000,
+            "slot": "sound"
+        },
+        {
+            "id": "sound_perfect",
+            "kind": "sound",
+            "label": "Perfect",
+            "rarity": "uncommon",
+            "price": 3000,
+            "slot": "sound"
+        },
+        {
+            "id": "sound_register",
+            "kind": "sound",
+            "label": "Register",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "sound"
+        },
+        {
+            "id": "sound_chips",
+            "kind": "sound",
+            "label": "Jackpot",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "sound"
+        },
+        {
+            "id": "sound_medal",
+            "kind": "sound",
+            "label": "Medal",
+            "rarity": "epic",
+            "price": 12000,
+            "slot": "sound"
+        },
+        {
+            "id": "emote_clap",
+            "kind": "emote",
+            "label": "Slow clap",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "emote"
+        },
+        {
+            "id": "emote_salute",
+            "kind": "emote",
+            "label": "Salute",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "emote"
+        },
+        {
+            "id": "emote_mindblown",
+            "kind": "emote",
+            "label": "Mind blown",
+            "rarity": "uncommon",
+            "price": 3000,
+            "slot": "emote"
+        },
+        {
+            "id": "emote_guitar",
+            "kind": "emote",
+            "label": "Air guitar",
+            "rarity": "uncommon",
+            "price": 3000,
+            "slot": "emote"
+        },
+        {
+            "id": "emote_boxing",
+            "kind": "emote",
+            "label": "Shadow boxing",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "emote"
+        },
+        {
+            "id": "emote_karate",
+            "kind": "emote",
+            "label": "Karate",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "emote"
+        },
+        {
+            "id": "emote_throat",
+            "kind": "emote",
+            "label": "Cut throat",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "emote"
+        },
+        {
+            "id": "emote_bow",
+            "kind": "emote",
+            "label": "Take a bow",
+            "rarity": "epic",
+            "price": 12000,
+            "slot": "emote"
+        },
+        {
+            "id": "emote_shuffle",
+            "kind": "emote",
+            "label": "Shuffle",
+            "rarity": "epic",
+            "price": 12000,
+            "slot": "emote"
+        },
+        {
+            "id": "emote_flip",
+            "kind": "emote",
+            "label": "Backflip",
+            "rarity": "legendary",
+            "price": 25000,
+            "slot": "emote"
+        },
+        {
+            "id": "mask_gaiter",
+            "kind": "clothing",
+            "label": "Neck gaiter",
+            "rarity": "uncommon",
+            "price": 3000,
+            "part": "mask",
+            "slot": "mask"
+        },
+        {
+            "id": "mask_specops",
+            "kind": "clothing",
+            "label": "Spec ops mask",
+            "rarity": "rare",
+            "price": 6000,
+            "part": "mask",
+            "slot": "mask"
+        },
+        {
+            "id": "mask_robot",
+            "kind": "clothing",
+            "label": "Robot mask",
+            "rarity": "rare",
+            "price": 6000,
+            "part": "mask",
+            "slot": "mask"
+        },
+        {
+            "id": "mask_oni",
+            "kind": "clothing",
+            "label": "Oni mask",
+            "rarity": "epic",
+            "price": 12000,
+            "part": "mask",
+            "slot": "mask"
+        },
+        {
+            "id": "mask_tech",
+            "kind": "clothing",
+            "label": "Tech mask",
+            "rarity": "epic",
+            "price": 12000,
+            "part": "mask",
+            "slot": "mask"
+        },
+        {
+            "id": "mask_skull",
+            "kind": "clothing",
+            "label": "Ornate skull",
+            "rarity": "legendary",
+            "price": 25000,
+            "part": "mask",
+            "slot": "mask"
+        },
+        {
+            "id": "mask_luminous",
+            "kind": "clothing",
+            "label": "Luminous mask",
+            "rarity": "legendary",
+            "price": 25000,
+            "part": "mask",
+            "slot": "mask"
+        },
+        {
+            "id": "hat_cowboy",
+            "kind": "clothing",
+            "label": "Cowboy hat",
+            "rarity": "uncommon",
+            "price": 3000,
+            "part": "hat",
+            "slot": "hat"
+        },
+        {
+            "id": "hat_top",
+            "kind": "clothing",
+            "label": "Top hat",
+            "rarity": "rare",
+            "price": 6000,
+            "part": "hat",
+            "slot": "hat"
+        },
+        {
+            "id": "glasses_heart",
+            "kind": "clothing",
+            "label": "Heart shades",
+            "rarity": "uncommon",
+            "price": 3000,
+            "part": "glasses",
+            "slot": "glasses"
+        },
+        {
+            "id": "glasses_glow",
+            "kind": "clothing",
+            "label": "Glow shades",
+            "rarity": "rare",
+            "price": 6000,
+            "part": "glasses",
+            "slot": "glasses"
+        },
+        {
+            "id": "top_hippy",
+            "kind": "clothing",
+            "label": "Striped hoodie",
+            "rarity": "uncommon",
+            "price": 3000,
+            "part": "top",
+            "slot": "top"
+        },
+        {
+            "id": "top_motocross",
+            "kind": "clothing",
+            "label": "Motocross jersey",
+            "rarity": "rare",
+            "price": 6000,
+            "part": "top",
+            "slot": "top"
+        },
+        {
+            "id": "top_racing",
+            "kind": "clothing",
+            "label": "Racing jacket",
+            "rarity": "rare",
+            "price": 6000,
+            "part": "top",
+            "slot": "top"
+        },
+        {
+            "id": "top_puffer",
+            "kind": "clothing",
+            "label": "Gradient puffer",
+            "rarity": "epic",
+            "price": 12000,
+            "part": "top",
+            "slot": "top"
+        },
+        {
+            "id": "shoes_skull",
+            "kind": "clothing",
+            "label": "Skull boots",
+            "rarity": "rare",
+            "price": 6000,
+            "part": "shoes",
+            "slot": "shoes"
+        },
+        {
+            "id": "shoes_lights",
+            "kind": "clothing",
+            "label": "Light-up trainers",
+            "rarity": "epic",
+            "price": 12000,
+            "part": "shoes",
+            "slot": "shoes"
+        },
+        {
+            "id": "shoes_gold",
+            "kind": "clothing",
+            "label": "Golden high tops",
+            "rarity": "epic",
+            "price": 12000,
+            "part": "shoes",
+            "slot": "shoes"
+        },
+        {
+            "id": "title_night",
+            "kind": "title",
+            "label": "Night shift",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "title"
+        },
+        {
+            "id": "title_regular",
+            "kind": "title",
+            "label": "The regular",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "title"
+        },
+        {
+            "id": "title_deadeye",
+            "kind": "title",
+            "label": "Deadeye",
+            "rarity": "uncommon",
+            "price": 3000,
+            "slot": "title"
+        },
+        {
+            "id": "title_wall",
+            "kind": "title",
+            "label": "The wall",
+            "rarity": "uncommon",
+            "price": 3000,
+            "slot": "title"
+        },
+        {
+            "id": "title_menace",
+            "kind": "title",
+            "label": "Menace",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "title"
+        },
+        {
+            "id": "title_last",
+            "kind": "title",
+            "label": "Last one standing",
+            "rarity": "epic",
+            "price": 12000,
+            "slot": "title"
+        },
+        {
+            "id": "title_untouchable",
+            "kind": "title",
+            "label": "Untouchable",
+            "rarity": "epic",
+            "price": 12000,
+            "slot": "title"
+        },
+        {
+            "id": "title_kingpin",
+            "kind": "title",
+            "label": "Kingpin",
+            "rarity": "legendary",
+            "price": 25000,
+            "slot": "title"
+        },
+        {
+            "id": "color_sky",
+            "kind": "color",
+            "label": "Sky",
+            "rarity": "common",
+            "price": 1500,
+            "color": "#6ec1ff",
+            "slot": "color"
+        },
+        {
+            "id": "color_mint",
+            "kind": "color",
+            "label": "Mint",
+            "rarity": "uncommon",
+            "price": 3000,
+            "color": "#7ce0b0",
+            "slot": "color"
+        },
+        {
+            "id": "color_coral",
+            "kind": "color",
+            "label": "Coral",
+            "rarity": "uncommon",
+            "price": 3000,
+            "color": "#ff8a73",
+            "slot": "color"
+        },
+        {
+            "id": "color_lime",
+            "kind": "color",
+            "label": "Lime",
+            "rarity": "rare",
+            "price": 6000,
+            "color": "#b7e05a",
+            "slot": "color"
+        },
+        {
+            "id": "color_rose",
+            "kind": "color",
+            "label": "Rose",
+            "rarity": "rare",
+            "price": 6000,
+            "color": "#ff8fc4",
+            "slot": "color"
+        },
+        {
+            "id": "color_violet",
+            "kind": "color",
+            "label": "Violet",
+            "rarity": "epic",
+            "price": 12000,
+            "color": "#b99cff",
+            "slot": "color"
+        },
+        {
+            "id": "color_gold",
+            "kind": "color",
+            "label": "Gold",
+            "rarity": "legendary",
+            "price": 25000,
+            "color": "#e3b748",
+            "slot": "color"
+        },
+        {
+            "id": "title_recruit",
+            "kind": "title",
+            "label": "Recruit",
+            "rarity": "common",
+            "price": 0,
+            "slot": "title",
+            "pass": 1
+        },
+        {
+            "id": "title_grinder",
+            "kind": "title",
+            "label": "Grinder",
+            "rarity": "uncommon",
+            "price": 0,
+            "slot": "title",
+            "pass": 1
+        },
+        {
+            "id": "title_headhunter",
+            "kind": "title",
+            "label": "Headhunter",
+            "rarity": "rare",
+            "price": 0,
+            "slot": "title",
+            "pass": 1
+        },
+        {
+            "id": "title_relentless",
+            "kind": "title",
+            "label": "Relentless",
+            "rarity": "epic",
+            "price": 0,
+            "slot": "title",
+            "pass": 1
+        },
+        {
+            "id": "title_seasoned",
+            "kind": "title",
+            "label": "Season one",
+            "rarity": "epic",
+            "price": 0,
+            "slot": "title",
+            "pass": 1
+        },
+        {
+            "id": "title_apex",
+            "kind": "title",
+            "label": "Apex",
+            "rarity": "legendary",
+            "price": 0,
+            "slot": "title",
+            "pass": 1
+        },
+        {
+            "id": "color_ice",
+            "kind": "color",
+            "label": "Ice",
+            "rarity": "uncommon",
+            "price": 0,
+            "color": "#a9e8ff",
+            "slot": "color",
+            "pass": 1
+        },
+        {
+            "id": "color_ember",
+            "kind": "color",
+            "label": "Ember",
+            "rarity": "rare",
+            "price": 0,
+            "color": "#ff9a52",
+            "slot": "color",
+            "pass": 1
+        },
+        {
+            "id": "color_toxic",
+            "kind": "color",
+            "label": "Toxic",
+            "rarity": "epic",
+            "price": 0,
+            "color": "#9dff5c",
+            "slot": "color",
+            "pass": 1
+        },
+        {
+            "id": "color_crimson",
+            "kind": "color",
+            "label": "Crimson",
+            "rarity": "legendary",
+            "price": 0,
+            "color": "#ff5c6c",
+            "slot": "color",
+            "pass": 1
+        },
+        {
+            "id": "sound_unlock",
+            "kind": "sound",
+            "label": "Unlocked",
+            "rarity": "uncommon",
+            "price": 0,
+            "slot": "sound",
+            "pass": 1
+        },
+        {
+            "id": "sound_hack",
+            "kind": "sound",
+            "label": "Access granted",
+            "rarity": "rare",
+            "price": 0,
+            "slot": "sound",
+            "pass": 1
+        },
+        {
+            "id": "sound_pass",
+            "kind": "sound",
+            "label": "Mission passed",
+            "rarity": "epic",
+            "price": 0,
+            "slot": "sound",
+            "pass": 1
+        },
+        {
+            "id": "emote_roof",
+            "kind": "emote",
+            "label": "Raise the roof",
+            "rarity": "uncommon",
+            "price": 0,
+            "slot": "emote",
+            "pass": 1
+        },
+        {
+            "id": "emote_heartbeat",
+            "kind": "emote",
+            "label": "Heartbeat",
+            "rarity": "rare",
+            "price": 0,
+            "slot": "emote",
+            "pass": 1
+        },
+        {
+            "id": "emote_synth",
+            "kind": "emote",
+            "label": "Air synth",
+            "rarity": "rare",
+            "price": 0,
+            "slot": "emote",
+            "pass": 1
+        },
+        {
+            "id": "emote_disco",
+            "kind": "emote",
+            "label": "Uncle disco",
+            "rarity": "epic",
+            "price": 0,
+            "slot": "emote",
+            "pass": 1
+        },
+        {
+            "id": "emote_dj",
+            "kind": "emote",
+            "label": "DJ set",
+            "rarity": "legendary",
+            "price": 0,
+            "slot": "emote",
+            "pass": 1
+        },
+        {
+            "id": "effect_bigtop",
+            "kind": "effect",
+            "label": "Big top",
+            "rarity": "uncommon",
+            "price": 0,
+            "slot": "effect",
+            "pass": 1
+        },
+        {
+            "id": "effect_starburst",
+            "kind": "effect",
+            "label": "Starburst",
+            "rarity": "rare",
+            "price": 0,
+            "slot": "effect",
+            "pass": 1
+        },
+        {
+            "id": "effect_halo",
+            "kind": "effect",
+            "label": "Halo",
+            "rarity": "epic",
+            "price": 0,
+            "slot": "effect",
+            "pass": 1
+        },
+        {
+            "id": "effect_disintegrate",
+            "kind": "effect",
+            "label": "Disintegrate",
+            "rarity": "legendary",
+            "price": 0,
+            "slot": "effect",
+            "pass": 1
+        },
+        {
+            "id": "finish_bodyguard",
+            "kind": "finish",
+            "label": "Bodyguard switchblade",
+            "rarity": "epic",
+            "price": 0,
+            "slot": "finish:WEAPON_SWITCHBLADE",
+            "pass": 1
+        },
+        {
+            "id": "banner_smoke",
+            "kind": "banner",
+            "label": "Smoke",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_camo",
+            "kind": "banner",
+            "label": "Woodland",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_carbon",
+            "kind": "banner",
+            "label": "Carbon",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_dusk",
+            "kind": "banner",
+            "label": "Dusk",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_thunder",
+            "kind": "banner",
+            "label": "Thunderhead",
+            "rarity": "uncommon",
+            "price": 3000,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_whiteout",
+            "kind": "banner",
+            "label": "Whiteout",
+            "rarity": "uncommon",
+            "price": 3000,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_jungle",
+            "kind": "banner",
+            "label": "Jungle",
+            "rarity": "uncommon",
+            "price": 3000,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_ink",
+            "kind": "banner",
+            "label": "Ink",
+            "rarity": "uncommon",
+            "price": 3000,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_neon",
+            "kind": "banner",
+            "label": "Neon city",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_chrome",
+            "kind": "banner",
+            "label": "Chrome",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_glitch",
+            "kind": "banner",
+            "label": "Glitch",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_skulls",
+            "kind": "banner",
+            "label": "Catacomb",
+            "rarity": "epic",
+            "price": 12000,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_wildfire",
+            "kind": "banner",
+            "label": "Wildfire",
+            "rarity": "epic",
+            "price": 12000,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_dragon",
+            "kind": "banner",
+            "label": "Dragon",
+            "rarity": "legendary",
+            "price": 25000,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_flag_se",
+            "kind": "banner",
+            "label": "Sweden",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_flag_no",
+            "kind": "banner",
+            "label": "Norway",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_flag_dk",
+            "kind": "banner",
+            "label": "Denmark",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_flag_fi",
+            "kind": "banner",
+            "label": "Finland",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_flag_gb",
+            "kind": "banner",
+            "label": "United Kingdom",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_flag_eng",
+            "kind": "banner",
+            "label": "England",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_flag_ie",
+            "kind": "banner",
+            "label": "Ireland",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_flag_us",
+            "kind": "banner",
+            "label": "United States",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_flag_ca",
+            "kind": "banner",
+            "label": "Canada",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_flag_de",
+            "kind": "banner",
+            "label": "Germany",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_flag_fr",
+            "kind": "banner",
+            "label": "France",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_flag_nl",
+            "kind": "banner",
+            "label": "Netherlands",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_flag_pl",
+            "kind": "banner",
+            "label": "Poland",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_flag_es",
+            "kind": "banner",
+            "label": "Spain",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_flag_it",
+            "kind": "banner",
+            "label": "Italy",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_flag_au",
+            "kind": "banner",
+            "label": "Australia",
+            "rarity": "common",
+            "price": 1500,
+            "slot": "banner"
+        },
+        {
+            "id": "banner_aurora",
+            "kind": "banner",
+            "label": "Aurora",
+            "rarity": "uncommon",
+            "price": 3000,
+            "slot": "banner",
+            "pass": 1
+        },
+        {
+            "id": "banner_riptide",
+            "kind": "banner",
+            "label": "Riptide",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "banner",
+            "pass": 1
+        },
+        {
+            "id": "banner_venom",
+            "kind": "banner",
+            "label": "Venom",
+            "rarity": "rare",
+            "price": 6000,
+            "slot": "banner",
+            "pass": 1
+        },
+        {
+            "id": "banner_magma",
+            "kind": "banner",
+            "label": "Magma",
+            "rarity": "epic",
+            "price": 12000,
+            "slot": "banner",
+            "pass": 1
+        },
+        {
+            "id": "banner_phoenix",
+            "kind": "banner",
+            "label": "Phoenix",
+            "rarity": "legendary",
+            "price": 25000,
+            "slot": "banner",
+            "pass": 1
+        }
+    ],
+    "bundles": [
+        {
+            "id": "bundle_goldrush",
+            "label": "Gold rush",
+            "text": "Everything that shines.",
+            "items": [
+                "tint_gold",
+                "finish_carbine",
+                "effect_banknotes",
+                "sound_register",
+                "color_gold"
+            ]
+        },
+        {
+            "id": "bundle_nightraid",
+            "label": "Night raid",
+            "text": "Quiet, dark and in first.",
+            "items": [
+                "mask_specops",
+                "finish_specialcarbine",
+                "tint_patrol",
+                "title_night",
+                "color_sky"
+            ]
+        },
+        {
+            "id": "bundle_oni",
+            "label": "Oni",
+            "text": "Smoke, horns and a warning.",
+            "items": [
+                "mask_oni",
+                "effect_vanish",
+                "emote_karate",
+                "title_menace",
+                "color_coral"
+            ]
+        },
+        {
+            "id": "bundle_showtime",
+            "label": "Showtime",
+            "text": "Win, then make sure they saw it.",
+            "items": [
+                "effect_confetti",
+                "effect_clown",
+                "sound_medal",
+                "emote_bow",
+                "emote_guitar"
+            ]
+        },
+        {
+            "id": "bundle_street",
+            "label": "Street lights",
+            "text": "Dressed for after dark.",
+            "items": [
+                "shoes_lights",
+                "glasses_glow",
+                "top_motocross",
+                "emote_shuffle",
+                "tint_pink"
+            ]
+        }
+    ]
+}

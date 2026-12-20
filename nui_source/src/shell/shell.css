@@ -1,0 +1,26 @@
+.shell { position: fixed; inset: 0; display: grid; grid-template-rows: 7.6rem minmax(0, 1fr); background: var(--pattern), var(--backdrop); }
+.shell.is-scene { background: none; }
+.status-line { display: flex; align-items: center; justify-content: flex-end; gap: 1rem; min-width: 0; padding-left: 2.4rem; font-size: var(--t-s); }
+.status-line .me { display: flex; align-items: center; gap: 1.6rem; min-width: 0; color: var(--muted); }
+.status-line .credits { display: flex; align-items: baseline; gap: 0.6rem; color: var(--accent-text); font-size: var(--t-l); }
+.status-line .credits small { color: var(--dim); font-size: 1.1rem; }
+.status-line .tool { display: grid; flex: none; place-items: center; width: 4.4rem; height: 4.4rem; font-size: 2rem; color: var(--dim); transition: background var(--fast), color var(--fast); }
+.status-line .tool:hover { color: var(--ink); background: var(--row); }
+.status-line .tool.is-active { background: var(--accent); color: var(--on-accent); }
+.status-line .tool svg { width: 2.4rem; height: 2.4rem; }
+.topbar { position: relative; z-index: 2; display: grid; grid-template-columns: 30rem minmax(0, 1fr) auto minmax(0, 1fr) 30rem; align-items: center; padding: 0 1.6rem 0 2.4rem; border-bottom: 1px solid var(--line); background: var(--strip); }
+.topbar::before { content: ""; }
+.topbar .wordmark { align-self: stretch; display: flex; align-items: center; padding: 0 2.4rem; border-bottom: 3px solid var(--accent); font-size: 4.4rem; }
+.topbar nav { display: flex; justify-content: flex-end; }
+.topbar nav:last-of-type { justify-content: flex-start; }
+
+.topbar nav button { display: flex; align-items: center; gap: 1rem; height: 5rem; margin-right: -0.8rem; padding: 0 2.8rem; background: var(--row); color: var(--dim); font-size: 1.6rem; clip-path: polygon(0 0, calc(100% - 1.6rem) 0, 100% 50%, calc(100% - 1.6rem) 100%, 0 100%, 1.6rem 50%); transition: background var(--fast), color var(--fast); }
+.topbar nav:last-of-type button { clip-path: polygon(1.6rem 0, 100% 0, calc(100% - 1.6rem) 50%, 100% 100%, 1.6rem 100%, 0 50%); }
+.topbar nav button:hover { background: var(--hover); color: var(--ink); }
+.topbar nav button.is-active { background: var(--accent-gradient); color: var(--on-accent); }
+
+.page { display: grid; grid-template-rows: minmax(0, 1fr); min-height: 0; overflow-y: auto; padding: 2.4rem; }
+.scene-panel { --fill: rgba(var(--dark), 0.92); }
+.friends-drawer { position: absolute; z-index: 20; top: 7.6rem; right: 0; bottom: 0; display: grid; width: 46rem; padding: 1.6rem; border-left: 1px solid var(--line); background: var(--pattern), rgb(var(--dark)); box-shadow: -1.6rem 0 4rem rgba(0, 0, 0, 0.5); }
+.friends-drawer > .side-card { min-height: 0; }
+.friends-drawer .v-cut { --shape: none; }

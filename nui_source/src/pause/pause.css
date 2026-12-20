@@ -1,0 +1,180 @@
+.pause {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    background: linear-gradient(90deg, rgba(4, 8, 18, 0.9) 0%, rgba(4, 8, 18, 0.55) 45%, rgba(4, 8, 18, 0.25) 100%);
+    backdrop-filter: blur(6px);
+    animation: pause-fade 160ms ease-out both;
+}
+
+.pause-side {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 46rem;
+    padding: 7rem 4.8rem 4.8rem;
+    border-right: 1px solid rgba(255, 255, 255, 0.06);
+    background: linear-gradient(180deg, rgba(16, 28, 58, 0.94), rgba(6, 10, 22, 0.96));
+}
+
+.pause-side::before {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 3px;
+    background: var(--accent-gradient);
+    content: "";
+}
+
+.pause-logo {
+    display: block;
+    line-height: 0;
+}
+
+.pause-logo svg {
+    width: 8rem;
+    height: auto;
+}
+
+.pause-kicker {
+    margin: 1.6rem 0 4rem;
+    color: var(--muted);
+    font-size: 1.4rem;
+    letter-spacing: 0.4em;
+}
+
+.pause-list {
+    display: grid;
+    gap: 0.6rem;
+}
+
+.pause-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+    width: 100%;
+    padding: 1.4rem 1.8rem;
+    overflow: hidden;
+    border: 1px solid transparent;
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--ink);
+    font: inherit;
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-align: left;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 120ms, border-color 120ms, padding 160ms;
+    animation: pause-slide 260ms cubic-bezier(0.2, 0.9, 0.2, 1) both;
+}
+
+.pause-item svg {
+    flex: none;
+    width: 2.2rem;
+    height: 2.2rem;
+    color: var(--muted);
+    transition: color 120ms;
+}
+
+.pause-item::before {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 3px;
+    background: var(--accent-gradient);
+    transform: scaleY(0);
+    transition: transform 160ms;
+    content: "";
+}
+
+.pause-item:hover {
+    padding-left: 2.4rem;
+    border-color: rgba(255, 255, 255, 0.06);
+    background: linear-gradient(90deg, var(--accent-tint, rgba(80, 140, 255, 0.16)), rgba(255, 255, 255, 0.02));
+}
+
+.pause-item:hover::before {
+    transform: scaleY(1);
+}
+
+.pause-item:hover svg {
+    color: var(--accent-text, var(--ink));
+}
+
+.pause-item.is-danger {
+    color: var(--muted);
+    font-size: 1.6rem;
+}
+
+.pause-item.is-danger:hover {
+    background: linear-gradient(90deg, rgba(220, 60, 70, 0.2), rgba(255, 255, 255, 0.02));
+    color: #ff8a8f;
+}
+
+.pause-item.is-danger:hover svg {
+    color: #ff8a8f;
+}
+
+.pause-item.is-danger::before {
+    background: #e2454f;
+}
+
+.pause-foot {
+    display: grid;
+    gap: 1.6rem;
+    margin-top: auto;
+}
+
+.pause-quit {
+    display: grid;
+    gap: 0.6rem;
+    color: var(--ink);
+    font-size: 1.6rem;
+}
+
+.pause-name {
+    color: var(--dim);
+    font-size: 1.3rem;
+}
+
+.pause-name b {
+    color: var(--muted);
+    font-weight: 600;
+}
+
+.pause-hint {
+    position: absolute;
+    right: 4.8rem;
+    bottom: 4rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--muted);
+    font-size: 1.3rem;
+    letter-spacing: 0.12em;
+}
+
+.pause-hint kbd {
+    padding: 0.3rem 0.8rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(0, 0, 0, 0.35);
+    color: var(--ink);
+    font: inherit;
+}
+
+@keyframes pause-fade {
+    from {
+        opacity: 0;
+    }
+}
+
+@keyframes pause-slide {
+    from {
+        opacity: 0;
+        transform: translateX(-2rem);
+    }
+}

@@ -1,0 +1,13 @@
+.rank-chip { display: inline-flex; align-items: center; gap: 0.6rem; height: 2.6rem; padding: 0 1rem; border: 1px solid var(--line-strong); background: var(--row); color: var(--muted); font-size: var(--t-s); cursor: pointer; transition: background var(--fast); }
+.rank-chip:hover, .rank-chip:focus-visible { background: var(--hover); color: var(--ink); }
+.rank-chip.is-held { border-color: var(--tier); color: var(--tier); }
+.rank-chip svg { width: 1.6rem; height: 1.6rem; }
+
+.featured-lobbies { display: grid; gap: 1.2rem; margin-bottom: auto; padding: 1.6rem; }
+.featured-lobbies h1 { display: flex; align-items: center; gap: 0.8rem; font-size: var(--t-xl); }
+.featured-lobbies h1 svg { width: 2rem; height: 2rem; color: var(--tier, var(--muted)); }
+.featured-lobbies ul { display: grid; gap: 0.4rem; list-style: none; }
+.featured-lobbies li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 1.2rem; min-height: 5.6rem; padding: 0.6rem 0.6rem 0.6rem 1.2rem; border-left: 2px solid var(--tier, var(--line-strong)); background: var(--row); }
+.featured-lobbies li > span:first-child { display: grid; min-width: 0; }
+.featured-lobbies li b { font-weight: 600; }
+.featured-lobbies li small { color: var(--muted); font-size: var(--t-s); }

@@ -1,0 +1,1 @@
+.tier-badge { display: inline-flex; align-items: center; gap: 0.6rem; color: var(--tier); font-size: var(--t-s); font-weight: 700; white-space: nowrap; }

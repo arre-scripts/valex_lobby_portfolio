@@ -1,0 +1,77 @@
+.locker .shop-main { padding-top: 2rem; }
+.locker-columns { display: grid; grid-template-columns: 26rem minmax(0, 1fr); gap: 2.4rem; min-height: 0; }
+
+.locker-tiles { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: minmax(0, 1fr); gap: 1rem; min-height: 0; }
+.locker-tiles button { --cut: 1rem; display: grid; grid-template-rows: minmax(0, 1fr) auto; min-height: 0; padding: 1px 1px 1rem; color: var(--muted); }
+.locker-tiles button:hover { --fill: var(--row); color: var(--ink); }
+.locker-tiles button.is-active { --edge: var(--accent); --fill: var(--accent); color: #fff; }
+.locker-tiles .shop-art { position: relative; min-height: 0; background: none; }
+.locker .locker-tiles .shop-art img { position: absolute; inset: 0; padding: 1rem; }
+.locker-tiles .shop-art.is-title, .locker-tiles .shop-art.is-name { padding: 0.8rem; font-size: var(--t-m); }
+.locker-tiles .shop-art.is-title b { color: inherit; font-size: var(--t-s); }
+.locker-tiles .is-bare .shop-art { opacity: 0.4; }
+.locker-tiles .is-bare .shop-art img { filter: grayscale(1); }
+.locker-tiles span.v-caps { padding: 0 0.6rem; text-align: center; }
+.locker-tiles small { position: absolute; top: 0.6rem; left: 1rem; color: var(--dim); font-size: var(--t-s); }
+.locker-tiles .is-active small { color: #fff; }
+
+.locker-group { display: grid; grid-template-rows: auto auto minmax(0, 1fr); align-content: start; gap: 1.2rem; min-height: 0; }
+.locker-tools { display: grid; grid-template-columns: 20rem minmax(0, 1fr); gap: 0.8rem; }
+.locker-scroll { min-height: 0; overflow-y: auto; padding-right: 0.8rem; }
+.shop-art.is-none svg { width: 5.6rem; height: 5.6rem; color: var(--dim); }
+.profile-locker { display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 1.6rem; height: 100%; min-height: 0; }
+.profile-locker > .shop { margin-top: 0; }
+.locker-columns.is-single { grid-template-columns: minmax(0, 1fr); }
+.weapon-columns { display: grid; grid-template-columns: 18rem 28rem minmax(0, 1fr); gap: 2rem; min-height: 0; }
+.weapon-list { display: grid; grid-template-rows: auto minmax(0, 1fr); align-content: start; gap: 1.2rem; min-height: 0; }
+.weapon-list .locker-scroll { display: grid; align-content: start; gap: 0.6rem; }
+.weapon-list button { --cut: 0.8rem; position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1rem; min-height: 4.8rem; padding: 0 1.4rem; color: var(--muted); text-align: left; }
+.weapon-list button:hover { --fill: var(--row); color: var(--ink); }
+.weapon-list button.is-active { --edge: var(--accent); --fill: var(--accent); color: #fff; }
+.weapon-list button.is-bare small { opacity: 0.6; }
+.weapon-list small { color: var(--dim); font-size: var(--t-s); }
+.weapon-list .is-active small { color: rgba(255, 255, 255, 0.8); }
+.weapon-list i.is-on { position: absolute; top: 50%; left: 0.4rem; width: 0.4rem; height: 1.6rem; background: var(--gold, #ffca28); transform: translateY(-50%); }
+.locker-weapons .locker-group { grid-template-rows: auto minmax(0, 1fr); }
+.locker-weapons .locker-group h3 { margin: 0 0 1rem; color: var(--dim); font-size: var(--t-s); }
+.locker-weapons .locker-group h3:not(:first-child) { margin-top: 2.4rem; }
+.locker-note { margin: 1rem 0 0; color: var(--dim); }
+.outfit-body { display: grid; grid-template-rows: auto auto auto minmax(0, 1fr); align-content: start; gap: 1.2rem; min-height: 0; }
+.outfit-tools { display: flex; justify-content: flex-end; }
+.outfit-tools:empty { display: none; }
+.outfit-make { display: flex; gap: 0.8rem; }
+.outfit-save { --cut: 0.8rem; --fill: var(--panel); --edge: var(--accent); display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 0.8rem; padding: 1rem; }
+.outfit-list { display: grid; gap: 0.8rem; margin: 0; padding: 0; list-style: none; }
+.outfit-list li { --cut: 0.8rem; --fill: var(--panel); display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto auto; align-items: center; gap: 1.2rem; padding: 1rem 1rem 1rem 1.4rem; }
+.outfit-list li.is-worn { --edge: var(--accent); }
+.outfit-list b { font-size: var(--t-m); }
+.outfit-list small { color: var(--accent); font-size: var(--t-s); }
+.outfit-icon { display: grid; place-items: center; width: 4rem; height: 4rem; background: var(--row); color: var(--muted); }
+.outfit-icon svg { width: 2.2rem; height: 2.2rem; }
+.locker-outfits .v-empty { align-self: center; }
+.locker.locker-weapons { grid-template-columns: 90rem minmax(0, 1fr); }
+.locker-weapons .shop-main { border-right: 0; background: linear-gradient(90deg, rgba(8, 11, 16, 0.95), rgba(8, 11, 16, 0.85) 75%, rgba(8, 11, 16, 0)); }
+.locker-weapons .weapon-columns { grid-template-columns: 18rem 26rem minmax(0, 1fr); }
+.locker-weapons .shop-grid { grid-template-columns: minmax(0, 1fr); grid-auto-rows: 22rem; }
+.locker-weapons .shop-stage { align-items: flex-end; }
+.locker-weapons .shop-stage:not(.is-shown) { background: none; }
+.locker-weapons .shop-stage .shop-details { width: 42rem; }
+.locker-weapons .shop-fallback { width: min(56rem, 70%); margin: 0 auto; }
+.locker-weapons .shop-fallback { grid-template-rows: minmax(0, 1fr) auto; align-self: stretch; }
+.weapon-list button.weapon-card { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 1fr); align-items: start; gap: 0; min-height: 13rem; padding: 1.2rem 1.4rem; }
+.weapon-card .name { color: var(--ink); font-size: var(--t-l); }
+.weapon-card.is-active .name { color: #fff; }
+.weapon-card > small { font-size: var(--t-xs, 1.1rem); }
+.weapon-card img { justify-self: center; align-self: center; max-width: 78%; max-height: 7rem; object-fit: contain; filter: drop-shadow(0 0.4rem 0.6rem rgba(0, 0, 0, 0.5)); }
+.weapon-card.is-bare img { opacity: 0.75; }
+.weapon-card .count { position: absolute; right: 1rem; bottom: 1rem; min-width: 2.6rem; padding: 0.2rem 0.6rem; border: 1px solid var(--line); background: rgba(0, 0, 0, 0.35); color: var(--muted); font-size: var(--t-s); text-align: center; }
+.weapon-card.is-active .count { border-color: rgba(255, 255, 255, 0.5); color: #fff; }
+.locker-weapons .weapon-columns { grid-template-columns: 18rem 30rem minmax(0, 1fr); }
+.shop-art.is-weapon img { width: 70%; max-height: 70%; object-fit: contain; }
+.locker-tiles button.is-icon { grid-template-rows: minmax(0, 1fr) auto; padding: 1px 1px 1.4rem; color: var(--ink); }
+.locker-tiles button.is-icon .tile-icon { display: grid; place-items: center; min-height: 0; color: var(--muted); transition: color var(--fast); }
+.locker-tiles button.is-icon .tile-icon svg { width: 5.2rem; height: 5.2rem; }
+.locker-tiles button.is-icon span.v-caps { font-size: var(--t-l); }
+.locker-tiles button.is-icon.is-active, .locker-tiles button.is-icon.is-active:hover { --edge: var(--accent); --fill: var(--active); box-shadow: inset 3px 0 var(--accent); color: var(--accent-text); }
+.locker-tiles button.is-icon.is-active .tile-icon { color: var(--accent-text); }
+.locker-tiles button.is-icon:hover:not(.is-active) .tile-icon { color: var(--ink); }

@@ -1,0 +1,8 @@
+.level-card { display: grid; gap: 1.2rem; padding: 1.6rem; }
+.level-card > header { display: flex; align-items: center; gap: 1.4rem; }
+.level-card .what { display: grid; gap: 0.2rem; }
+.level-card h1 { font-size: var(--t-xl); }
+.level-card .what small { color: var(--dim); font-size: var(--t-s); }
+.level-card .numbers { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.4rem; }
+.level-card .v-stat { padding: 1rem 1.2rem; background: var(--row); }
+.player-card .name b .v-level, .who b .v-level, .member-cell .who b .v-level { margin-right: 0.8rem; }

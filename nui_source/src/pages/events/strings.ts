@@ -1,0 +1,16 @@
+export const strings = {
+    page: "Tournaments",
+    empty: "Nothing planned yet",
+    emptyText: "Staff plan events here. Weekly ones show up a few days ahead.",
+    prize: "Prize pool",
+    credits: "credits",
+    startsIn: "Starts in",
+    live: "Live now",
+    signedUp: "Signed up",
+    players: (count: number) => `${count} signed up`,
+    signUp: "Sign up",
+    leave: "Leave",
+    join: "Join",
+    remind: "Remind me",
+    reminded: "Reminder on",
+};

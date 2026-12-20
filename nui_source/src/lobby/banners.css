@@ -1,0 +1,5 @@
+.identity .who.v-bannered { --banner-hold: 30%; margin: calc(1px - 2rem) calc(1px - 2rem) 0; padding: calc(2rem - 1px); }
+.player-card .who.v-bannered { --banner-hold: 30%; margin: calc(1px - 1.6rem) calc(1px - 1.6rem) 0; padding: calc(1.6rem - 1px); }
+.v-table td.v-bannered { --banner-hold: 30%; --banner-width: 85%; --banner-max: 36rem; --banner-strength: 0.7; }
+.v-table tr.is-selected td.v-bannered { --banner-strength: 0.45; }
+.party-slot.v-bannered { --banner-width: 85%; --banner-max: 36rem; --banner-hold: 30%; --banner-strength: 0.6; }
